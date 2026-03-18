@@ -76,8 +76,8 @@ User Input → Streamlit UI → Recommendation Pipeline → Logic → Output
 
 1. Install dependencies:
    pip install -r requirements.txt
-   Run the app:
+2. Run the app:
    streamlit run app.py
-   Open:
+3. Open:
    http://localhost:8501
    
